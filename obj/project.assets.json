@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\14ali\\OneDrive\\Desktop\\U4 Knots&Crosses game file\\KnotsAndCrossesU4\\KnotsAndCrossesU4.vbproj",
+      "projectUniqueName": "C:\\Users\\14ali\\OneDrive\\Desktop\\KnotsAndCrossesU4\\KnotsAndCrossesU4.vbproj",
       "projectName": "KnotsAndCrossesU4",
-      "projectPath": "C:\\Users\\14ali\\OneDrive\\Desktop\\U4 Knots&Crosses game file\\KnotsAndCrossesU4\\KnotsAndCrossesU4.vbproj",
+      "projectPath": "C:\\Users\\14ali\\OneDrive\\Desktop\\KnotsAndCrossesU4\\KnotsAndCrossesU4.vbproj",
       "packagesPath": "C:\\Users\\14ali\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\14ali\\OneDrive\\Desktop\\U4 Knots&Crosses game file\\KnotsAndCrossesU4\\obj\\",
+      "outputPath": "C:\\Users\\14ali\\OneDrive\\Desktop\\KnotsAndCrossesU4\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\14ali\\AppData\\Roaming\\NuGet\\NuGet.Config",

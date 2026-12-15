@@ -36,4 +36,8 @@ Public Class Form2
     Private Sub btn9Board_Click(sender As Object, e As EventArgs) Handles btn9Board.Click
 
     End Sub
+
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles btnPlayAgain.Click
+
+    End Sub
 End Class

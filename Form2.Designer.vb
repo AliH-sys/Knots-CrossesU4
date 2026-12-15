@@ -31,6 +31,7 @@ Partial Class Form2
         btn9Board = New Button()
         btn4Board = New Button()
         btn5Board = New Button()
+        btnPlayAgain = New Button()
         SuspendLayout()
         ' 
         ' btn1Board
@@ -114,12 +115,22 @@ Partial Class Form2
         btn5Board.Text = "5"
         btn5Board.UseVisualStyleBackColor = True
         ' 
+        ' btnPlayAgain
+        ' 
+        btnPlayAgain.Location = New Point(767, 389)
+        btnPlayAgain.Name = "btnPlayAgain"
+        btnPlayAgain.Size = New Size(139, 97)
+        btnPlayAgain.TabIndex = 2
+        btnPlayAgain.Text = "Play Again"
+        btnPlayAgain.UseVisualStyleBackColor = True
+        ' 
         ' Form2
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(182), CByte(198), CByte(250))
         ClientSize = New Size(929, 498)
+        Controls.Add(btnPlayAgain)
         Controls.Add(btn5Board)
         Controls.Add(btn4Board)
         Controls.Add(btn9Board)
@@ -144,6 +155,7 @@ Partial Class Form2
     Friend WithEvents btn9Board As Button
     Friend WithEvents btn4Board As Button
     Friend WithEvents btn5Board As Button
+    Friend WithEvents btnPlayAgain As Button
 
 
 
