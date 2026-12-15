@@ -1,0 +1,40 @@
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.exe
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.deps.json
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.runtimeconfig.json
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.runtimeconfig.dev.json
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.dll
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.pdb
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.Form1.resources
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.Resources.resources
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.vbproj.GenerateResource.cache
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.AssemblyInfoInputs.cache
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.AssemblyInfo.vb
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.vbproj.CoreCompileInputs.cache
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.dll
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\refint\KnotsAndCrossesU4.dll
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.pdb
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.genruntimeconfig.cache
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\ref\KnotsAndCrossesU4.dll
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAnd.AFAD5FB9.Up2Date
+C:\Users\261527\OneDrive - The Sixth Form Bolton\BTEC Ext  Dip IT\Year 1\Unit 4 Programming\ASSIGNMENT 2\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.Form2.resources
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.dll
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\refint\KnotsAndCrossesU4.dll
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.pdb
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.exe
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.deps.json
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.runtimeconfig.json
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.runtimeconfig.dev.json
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.dll
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\bin\Debug\net10.0-windows\KnotsAndCrossesU4.pdb
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.Form1.resources
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.Form2.resources
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.Resources.resources
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.vbproj.GenerateResource.cache
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.AssemblyInfoInputs.cache
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.AssemblyInfo.vb
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.vbproj.CoreCompileInputs.cache
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAndCrossesU4.genruntimeconfig.cache
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\ref\KnotsAndCrossesU4.dll
+C:\Users\14ali\OneDrive\Desktop\U4 Knots&Crosses game file\KnotsAndCrossesU4\obj\Debug\net10.0-windows\KnotsAnd.AFAD5FB9.Up2Date
