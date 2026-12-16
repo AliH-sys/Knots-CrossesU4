@@ -31,98 +31,119 @@ Partial Class Form2
         btn9Board = New Button()
         btn4Board = New Button()
         btn5Board = New Button()
-        btnPlayAgain = New Button()
+        btnStartTheNewGame = New Button()
+        btnGoingBackToTheMainMenu = New Button()
+        btnPauseTheGame = New Button()
+        btnResumeTheGame = New Button()
         SuspendLayout()
         ' 
         ' btn1Board
         ' 
-        btn1Board.Location = New Point(246, 47)
+        btn1Board.Location = New Point(246, 74)
         btn1Board.Name = "btn1Board"
         btn1Board.Size = New Size(136, 108)
         btn1Board.TabIndex = 0
-        btn1Board.Text = "1"
         btn1Board.UseVisualStyleBackColor = True
         ' 
         ' btn2Board
         ' 
-        btn2Board.Location = New Point(388, 47)
+        btn2Board.Location = New Point(388, 74)
         btn2Board.Name = "btn2Board"
         btn2Board.Size = New Size(136, 108)
         btn2Board.TabIndex = 0
-        btn2Board.Text = "2"
         btn2Board.UseVisualStyleBackColor = True
         ' 
         ' btn3Board
         ' 
-        btn3Board.Location = New Point(530, 47)
+        btn3Board.Location = New Point(530, 74)
         btn3Board.Name = "btn3Board"
         btn3Board.Size = New Size(136, 108)
         btn3Board.TabIndex = 0
-        btn3Board.Text = "3"
         btn3Board.UseVisualStyleBackColor = True
         ' 
         ' btn6Board
         ' 
-        btn6Board.Location = New Point(530, 161)
+        btn6Board.Location = New Point(530, 188)
         btn6Board.Name = "btn6Board"
         btn6Board.Size = New Size(136, 108)
         btn6Board.TabIndex = 0
-        btn6Board.Text = "6"
         btn6Board.UseVisualStyleBackColor = True
         ' 
         ' btn7Board
         ' 
-        btn7Board.Location = New Point(246, 275)
+        btn7Board.Location = New Point(246, 302)
         btn7Board.Name = "btn7Board"
         btn7Board.Size = New Size(136, 108)
         btn7Board.TabIndex = 0
-        btn7Board.Text = "7"
         btn7Board.UseVisualStyleBackColor = True
         ' 
         ' btn8Board
         ' 
-        btn8Board.Location = New Point(388, 275)
+        btn8Board.Location = New Point(388, 302)
         btn8Board.Name = "btn8Board"
         btn8Board.Size = New Size(136, 108)
         btn8Board.TabIndex = 0
-        btn8Board.Text = "8"
         btn8Board.UseVisualStyleBackColor = True
         ' 
         ' btn9Board
         ' 
-        btn9Board.Location = New Point(530, 275)
+        btn9Board.Location = New Point(530, 302)
         btn9Board.Name = "btn9Board"
         btn9Board.Size = New Size(136, 108)
         btn9Board.TabIndex = 0
-        btn9Board.Text = "9"
         btn9Board.UseVisualStyleBackColor = True
         ' 
         ' btn4Board
         ' 
-        btn4Board.Location = New Point(246, 161)
+        btn4Board.Location = New Point(246, 188)
         btn4Board.Name = "btn4Board"
         btn4Board.Size = New Size(136, 108)
         btn4Board.TabIndex = 1
-        btn4Board.Text = "4"
         btn4Board.UseVisualStyleBackColor = True
         ' 
         ' btn5Board
         ' 
-        btn5Board.Location = New Point(388, 161)
+        btn5Board.Location = New Point(388, 188)
         btn5Board.Name = "btn5Board"
         btn5Board.Size = New Size(136, 108)
         btn5Board.TabIndex = 1
-        btn5Board.Text = "5"
         btn5Board.UseVisualStyleBackColor = True
         ' 
-        ' btnPlayAgain
+        ' btnStartTheNewGame
         ' 
-        btnPlayAgain.Location = New Point(767, 389)
-        btnPlayAgain.Name = "btnPlayAgain"
-        btnPlayAgain.Size = New Size(139, 97)
-        btnPlayAgain.TabIndex = 2
-        btnPlayAgain.Text = "Play Again"
-        btnPlayAgain.UseVisualStyleBackColor = True
+        btnStartTheNewGame.Location = New Point(802, 392)
+        btnStartTheNewGame.Name = "btnStartTheNewGame"
+        btnStartTheNewGame.Size = New Size(121, 100)
+        btnStartTheNewGame.TabIndex = 2
+        btnStartTheNewGame.Text = "Start A New Game"
+        btnStartTheNewGame.UseVisualStyleBackColor = True
+        ' 
+        ' btnGoingBackToTheMainMenu
+        ' 
+        btnGoingBackToTheMainMenu.Location = New Point(802, 286)
+        btnGoingBackToTheMainMenu.Name = "btnGoingBackToTheMainMenu"
+        btnGoingBackToTheMainMenu.Size = New Size(121, 100)
+        btnGoingBackToTheMainMenu.TabIndex = 3
+        btnGoingBackToTheMainMenu.Text = "Go Back To The Main Menu"
+        btnGoingBackToTheMainMenu.UseVisualStyleBackColor = True
+        ' 
+        ' btnPauseTheGame
+        ' 
+        btnPauseTheGame.Location = New Point(802, 74)
+        btnPauseTheGame.Name = "btnPauseTheGame"
+        btnPauseTheGame.Size = New Size(119, 100)
+        btnPauseTheGame.TabIndex = 4
+        btnPauseTheGame.Text = "Pause The Game"
+        btnPauseTheGame.UseVisualStyleBackColor = True
+        ' 
+        ' btnResumeTheGame
+        ' 
+        btnResumeTheGame.Location = New Point(802, 180)
+        btnResumeTheGame.Name = "btnResumeTheGame"
+        btnResumeTheGame.Size = New Size(119, 100)
+        btnResumeTheGame.TabIndex = 5
+        btnResumeTheGame.Text = "Resume The Game"
+        btnResumeTheGame.UseVisualStyleBackColor = True
         ' 
         ' Form2
         ' 
@@ -130,7 +151,10 @@ Partial Class Form2
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(182), CByte(198), CByte(250))
         ClientSize = New Size(929, 498)
-        Controls.Add(btnPlayAgain)
+        Controls.Add(btnResumeTheGame)
+        Controls.Add(btnPauseTheGame)
+        Controls.Add(btnGoingBackToTheMainMenu)
+        Controls.Add(btnStartTheNewGame)
         Controls.Add(btn5Board)
         Controls.Add(btn4Board)
         Controls.Add(btn9Board)
@@ -155,7 +179,10 @@ Partial Class Form2
     Friend WithEvents btn9Board As Button
     Friend WithEvents btn4Board As Button
     Friend WithEvents btn5Board As Button
-    Friend WithEvents btnPlayAgain As Button
+    Friend WithEvents btnStartTheNewGame As Button
+    Friend WithEvents btnGoingBackToTheMainMenu As Button
+    Friend WithEvents btnPauseTheGame As Button
+    Friend WithEvents btnResumeTheGame As Button
 
 
 

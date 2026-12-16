@@ -30,6 +30,7 @@ Partial Class Form1
         lblPlayer1Name = New Label()
         lblPlayer2Name = New Label()
         txtPly2 = New TextBox()
+        Label2 = New Label()
         SuspendLayout()
         ' 
         ' Label1
@@ -129,6 +130,19 @@ Partial Class Form1
         txtPly2.Size = New Size(167, 74)
         txtPly2.TabIndex = 8
         ' 
+        ' Label2
+        ' 
+        Label2.AutoSize = True
+        Label2.BackColor = Color.FromArgb(CByte(255), CByte(147), CByte(23))
+        Label2.BorderStyle = BorderStyle.FixedSingle
+        Label2.Font = New Font("Segoe UI Variable Display", 20.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label2.ForeColor = Color.White
+        Label2.Location = New Point(464, 78)
+        Label2.Name = "Label2"
+        Label2.Size = New Size(248, 74)
+        Label2.TabIndex = 7
+        Label2.Text = "(Player1) - (Score)" & vbCrLf & "(player2) - (Score)"
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
@@ -137,6 +151,7 @@ Partial Class Form1
         ClientSize = New Size(929, 498)
         Controls.Add(lblPlayer2Name)
         Controls.Add(txtPly2)
+        Controls.Add(Label2)
         Controls.Add(lblPlayer1Name)
         Controls.Add(txtPly1)
         Controls.Add(bntExitTheGame)
@@ -158,5 +173,6 @@ Partial Class Form1
     Friend WithEvents lblPlayer1Name As Label
     Friend WithEvents lblPlayer2Name As Label
     Friend WithEvents txtPly2 As TextBox
+    Friend WithEvents Label2 As Label
 
 End Class

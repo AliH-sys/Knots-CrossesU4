@@ -8,7 +8,7 @@
     End Sub
 
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles btnStartGame.Click
-        Form2.Show() 'This opens the form1 which is where the board is and where the users will actually play the game
+        Form2.Show() 'Makes form2 appear whcih has the board where the user will play
     End Sub
 
     Private Sub Button3_Click(sender As Object, e As EventArgs) Handles btnResetGame.Click
@@ -19,11 +19,11 @@
 
     End Sub
 
-    Private Sub lblPlayer1Name_Click(sender As Object, e As EventArgs) Handles lblPlayer1Name.Click
+    Private Sub lblPlayer1Name_Click(sender As Object, e As EventArgs) Handles lblPlayer1Name.Click, Label2.Click
 
     End Sub
 
     Private Sub bntExitTheGame_Click(sender As Object, e As EventArgs) Handles bntExitTheGame.Click
-        Me.Close() 'This closes the game
+        Me.Close() 'command to close the game
     End Sub
 End Class

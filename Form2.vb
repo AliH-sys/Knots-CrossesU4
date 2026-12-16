@@ -1,43 +1,147 @@
-﻿
-Public Class Form2
+﻿Public Class Form2
 
+
+
+    Private Sub ClearButtons() 'This functions clears out the buttons
+        btn1Board.Text = ""
+        btn2Board.Text = ""
+        btn3Board.Text = ""
+        btn4Board.Text = ""
+        btn5Board.Text = ""
+        btn6Board.Text = ""
+        btn7Board.Text = ""
+        btn8Board.Text = ""
+        btn9Board.Text = ""
+    End Sub
+
+    Private Function CalculateWin() As Boolean 'This function calcualtes if the player won or not
+        If btn1Board.Text = "X" AndAlso
+            btn2Board.Text = "X" AndAlso
+            btn3Board.Text = "X" Then
+            MessageBox.Show("player1 wins")
+            Return True
+        ElseIf btn1Board.Text = "O" AndAlso
+               btn2Board.Text = "O" AndAlso
+               btn3Board.Text = "O" Then
+            MessageBox.Show("Player 2 Wins")
+            Return True
+        ElseIf btn1Board.Text = "X" AndAlso
+               btn5Board.Text = "X" AndAlso
+               btn9Board.Text = "X" Then
+            MessageBox.Show("Player1 Wins")
+            Return True
+
+
+        End If
+
+        Return False
+    End Function
+
+    Private Sub EnabledButtons() ' This functions enables all the buttons
+        btn1Board.Enabled = True
+        btn2Board.Enabled = True
+        btn3Board.Enabled = True
+        btn4Board.Enabled = True
+        btn5Board.Enabled = True
+        btn6Board.Enabled = True
+        btn7Board.Enabled = True
+        btn8Board.Enabled = True
+        btn9Board.Enabled = True
+    End Sub
+
+    Private Sub DisableButtons() 'This function disables all the buttons
+        btn1Board.Enabled = False
+        btn2Board.Enabled = False
+        btn3Board.Enabled = False
+        btn4Board.Enabled = False
+        btn5Board.Enabled = False
+        btn6Board.Enabled = False
+        btn7Board.Enabled = False
+        btn8Board.Enabled = False
+        btn9Board.Enabled = False
+    End Sub
     Private Sub Form2_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
     End Sub
 
     Private Sub btn1Board_Click(sender As Object, e As EventArgs) Handles btn1Board.Click
+        btn1Board.Text = "X"
+        If CalculateWin() = True Then
+            DisableButtons()
+        End If
 
     End Sub
 
     Private Sub btn2Board_Click(sender As Object, e As EventArgs) Handles btn2Board.Click
-
+        btn2Board.Text = "X"
+        If CalculateWin() = True Then
+            DisableButtons()
+        End If
     End Sub
 
     Private Sub btn3Board_Click(sender As Object, e As EventArgs) Handles btn3Board.Click
-
+        btn3Board.Text = "X"
+        If CalculateWin() = True Then
+            DisableButtons()
+        End If
     End Sub
 
     Private Sub btn4Board_Click(sender As Object, e As EventArgs) Handles btn4Board.Click
-
+        btn4Board.Text = "X"
+        If CalculateWin() = True Then
+            DisableButtons()
+        End If
     End Sub
 
     Private Sub btn6Board_Click(sender As Object, e As EventArgs) Handles btn6Board.Click
-
+        btn6Board.Text = "X"
+        If CalculateWin() = True Then
+            DisableButtons()
+        End If
     End Sub
 
     Private Sub btn7Board_Click(sender As Object, e As EventArgs) Handles btn7Board.Click
-
+        btn7Board.Text = "X"
+        If CalculateWin() = True Then
+            DisableButtons()
+        End If
     End Sub
 
     Private Sub btn8Board_Click(sender As Object, e As EventArgs) Handles btn8Board.Click
-
+        btn8Board.Text = "X"
+        If CalculateWin() = True Then
+            DisableButtons()
+        End If
     End Sub
 
     Private Sub btn9Board_Click(sender As Object, e As EventArgs) Handles btn9Board.Click
-
+        btn9Board.Text = "X"
+        If CalculateWin() = True Then
+            DisableButtons()
+        End If
     End Sub
 
-    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles btnPlayAgain.Click
+    Private Sub btnStartTheNewGame_Click(sender As Object, e As EventArgs) Handles btnStartTheNewGame.Click
+        ClearButtons()
+        EnabledButtons()
+    End Sub
 
+    Private Sub btnGoingBackToTheMainMenu_Click(sender As Object, e As EventArgs) Handles btnGoingBackToTheMainMenu.Click
+        Close()
+    End Sub
+
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles btnPauseTheGame.Click
+        DisableButtons()
+    End Sub
+
+    Private Sub btnResumeTheGame_Click(sender As Object, e As EventArgs) Handles btnResumeTheGame.Click
+        EnabledButtons()
+    End Sub
+
+    Private Sub btn5Board_Click(sender As Object, e As EventArgs) Handles btn5Board.Click
+        btn5Board.Text = "X"
+        If CalculateWin() = True Then
+            DisableButtons()
+        End If
     End Sub
 End Class
