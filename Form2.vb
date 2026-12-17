@@ -18,18 +18,45 @@
         If btn1Board.Text = "X" AndAlso
             btn2Board.Text = "X" AndAlso
             btn3Board.Text = "X" Then
-            MessageBox.Show("player1 wins")
+            MessageBox.Show("player1 wins!")
             Return True
         ElseIf btn1Board.Text = "O" AndAlso
                btn2Board.Text = "O" AndAlso
                btn3Board.Text = "O" Then
-            MessageBox.Show("Player 2 Wins")
+            MessageBox.Show("Player 2 Wins!")
             Return True
         ElseIf btn1Board.Text = "X" AndAlso
                btn5Board.Text = "X" AndAlso
                btn9Board.Text = "X" Then
-            MessageBox.Show("Player1 Wins")
+            MessageBox.Show("Player1 Wins!")
             Return True
+        ElseIf btn1Board.Text = "O" AndAlso
+                btn5Board.Text = "O" AndAlso
+                btn9Board.Text = "O" Then
+            MessageBox.Show("Player2 Wins!")
+            Return True
+        ElseIf btn1Board.Text = "X" AndAlso
+                btn4Board.Text = "X" AndAlso
+                btn7Board.Text = "X" Then
+            MessageBox.Show("Player1 Wins!")
+            Return True
+        ElseIf btn1Board.Text = "O" AndAlso
+                btn4Board.Text = "O" AndAlso
+                btn7Board.Text = "O" Then
+            MessageBox.Show("Player1 Wins!")
+            Return True
+        ElseIf btn2Board.Text = "X" AndAlso
+                btn5Board.Text = "X" AndAlso
+                btn8Board.Text = "X" Then
+            MessageBox.Show("Player1 Wins!")
+            Return True
+        ElseIf btn2Board.Text = "O" AndAlso
+                btn5Board.Text = "O" AndAlso
+                btn8Board.Text = "O" Then
+            MessageBox.Show("Player2 Wins!")
+            Return True
+
+
 
 
         End If
