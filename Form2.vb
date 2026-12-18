@@ -4,8 +4,8 @@
     Dim Turn As Integer = 0
 
     Private Sub Draw()
-        While TurnNum IsNot = 9 Then
-            Turn +1 
+        While Turn < TurnNum
+            Turn += 1
 
 
         End While
@@ -31,7 +31,7 @@
         btn9Board.Text = ""
     End Sub
 
-    Private Function CalculateWin() As Boolean 'This function calcualtes if the player won or not
+    Private Function CalculateWin() As Boolean 'This function calcualtes which player won and then displays the player name and the word "Won"
         If btn1Board.Text = "X" AndAlso
             btn2Board.Text = "X" AndAlso
             btn3Board.Text = "X" Then
@@ -147,8 +147,13 @@
     End Sub
 
     Private Sub btn1Board_Click(sender As Object, e As EventArgs) Handles btn1Board.Click
+<<<<<<< HEAD
         btn1Board.Text = currentPlayer
         If CalculateWin() = True Then
+=======
+        btn1Board.Text = "X" ' This gives player 1 the turn
+        If CalculateWin() = True Then ' this if will calculate whether the player won or not and if they won it will call the winfunction and disable the buttons
+>>>>>>> 4a2a2718b389f89aea0b7acd0932f3799f27ce50
             DisableButtons()
         Else
             SwitchPlayer()

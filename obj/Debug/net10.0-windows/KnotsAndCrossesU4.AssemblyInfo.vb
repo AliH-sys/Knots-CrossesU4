@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("KnotsAndCrossesU4"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+085fa3fa3817cc38fc2decb11615614beeb6840d"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c11ca31b7f187127c6ca8d68aa30f7e6346492db"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("KnotsAndCrossesU4"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("KnotsAndCrossesU4"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _
