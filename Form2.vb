@@ -1,6 +1,23 @@
 ﻿Public Class Form2
+    Dim currentPlayer As String = "X"
+    Dim TurnNum As Integer = 9
+    Dim Turn As Integer = 0
+
+    Private Sub Draw()
+        While TurnNum IsNot = 9 Then
+            Turn +1 
 
 
+        End While
+    End Sub
+
+    Private Sub SwitchPlayer()
+        If currentPlayer = "X" Then
+            currentPlayer = "O"
+        Else
+            currentPlayer = "X"
+        End If
+    End Sub
 
     Private Sub ClearButtons() 'This functions clears out the buttons
         btn1Board.Text = ""
@@ -43,7 +60,7 @@
         ElseIf btn1Board.Text = "O" AndAlso
                 btn4Board.Text = "O" AndAlso
                 btn7Board.Text = "O" Then
-            MessageBox.Show("Player1 Wins!")
+            MessageBox.Show("Player2 Wins!")
             Return True
         ElseIf btn2Board.Text = "X" AndAlso
                 btn5Board.Text = "X" AndAlso
@@ -55,8 +72,46 @@
                 btn8Board.Text = "O" Then
             MessageBox.Show("Player2 Wins!")
             Return True
-
-
+        ElseIf btn3Board.Text = "X" AndAlso
+                btn6Board.Text = "X" AndAlso
+                btn9Board.Text = "X" Then
+            MessageBox.Show("Player1 Wins!")
+            Return True
+        ElseIf btn3Board.Text = "O" AndAlso
+                btn6Board.Text = "O" AndAlso
+                btn9Board.Text = "O" Then
+            MessageBox.Show("Player2 Wins!")
+            Return True
+        ElseIf btn3Board.Text = "X" AndAlso
+                btn5Board.Text = "X" AndAlso
+                btn7Board.Text = "X" Then
+            MessageBox.Show("Player1 Wins!")
+            Return True
+        ElseIf btn3Board.Text = "O" AndAlso
+                btn5Board.Text = "O" AndAlso
+                btn7Board.Text = "O" Then
+            MessageBox.Show("Player2 Wins!")
+            Return True
+        ElseIf btn4Board.Text = "X" AndAlso
+                btn5Board.Text = "X" AndAlso
+                btn6Board.Text = "X" Then
+            MessageBox.Show("Player1 Wins!")
+            Return True
+        ElseIf btn4Board.Text = "O" AndAlso
+                btn5Board.Text = "O" AndAlso
+                btn6Board.Text = "O" Then
+            MessageBox.Show("Player2 Wins!")
+            Return True
+        ElseIf btn7Board.Text = "X" AndAlso
+                btn8Board.Text = "X" AndAlso
+                btn9Board.Text = "X" Then
+            MessageBox.Show("Player1 Wins!")
+            Return True
+        ElseIf btn7Board.Text = "O" AndAlso
+                btn8Board.Text = "O" AndAlso
+                btn9Board.Text = "O" Then
+            MessageBox.Show("Player2 Wins!")
+            Return True
 
 
         End If
@@ -92,60 +147,83 @@
     End Sub
 
     Private Sub btn1Board_Click(sender As Object, e As EventArgs) Handles btn1Board.Click
-        btn1Board.Text = "X"
+        btn1Board.Text = currentPlayer
         If CalculateWin() = True Then
             DisableButtons()
+        Else
+            SwitchPlayer()
         End If
-
+        btn1Board.Enabled = False
     End Sub
 
     Private Sub btn2Board_Click(sender As Object, e As EventArgs) Handles btn2Board.Click
-        btn2Board.Text = "X"
+        btn2Board.Text = currentPlayer
         If CalculateWin() = True Then
             DisableButtons()
+        Else
+            SwitchPlayer()
         End If
+        btn2Board.Enabled = False
     End Sub
 
     Private Sub btn3Board_Click(sender As Object, e As EventArgs) Handles btn3Board.Click
-        btn3Board.Text = "X"
+        btn3Board.Text = currentPlayer
         If CalculateWin() = True Then
             DisableButtons()
+        Else
+            SwitchPlayer()
         End If
+        btn3Board.Enabled = False
     End Sub
 
     Private Sub btn4Board_Click(sender As Object, e As EventArgs) Handles btn4Board.Click
-        btn4Board.Text = "X"
+        btn4Board.Text = currentPlayer
         If CalculateWin() = True Then
             DisableButtons()
+        Else
+            SwitchPlayer()
         End If
+        btn4Board.Enabled = False
     End Sub
 
     Private Sub btn6Board_Click(sender As Object, e As EventArgs) Handles btn6Board.Click
-        btn6Board.Text = "X"
+        btn6Board.Text = currentPlayer
         If CalculateWin() = True Then
             DisableButtons()
+        Else
+            SwitchPlayer()
         End If
+        btn6Board.Enabled = False
     End Sub
 
     Private Sub btn7Board_Click(sender As Object, e As EventArgs) Handles btn7Board.Click
-        btn7Board.Text = "X"
+        btn7Board.Text = currentPlayer
         If CalculateWin() = True Then
             DisableButtons()
+        Else
+            SwitchPlayer()
         End If
+        btn7Board.Enabled = False
     End Sub
 
     Private Sub btn8Board_Click(sender As Object, e As EventArgs) Handles btn8Board.Click
-        btn8Board.Text = "X"
+        btn8Board.Text = currentPlayer
         If CalculateWin() = True Then
             DisableButtons()
+        Else
+            SwitchPlayer()
         End If
+        btn8Board.Enabled = False
     End Sub
 
     Private Sub btn9Board_Click(sender As Object, e As EventArgs) Handles btn9Board.Click
-        btn9Board.Text = "X"
+        btn9Board.Text = currentPlayer
         If CalculateWin() = True Then
             DisableButtons()
+        Else
+            SwitchPlayer()
         End If
+        btn9Board.Enabled = False
     End Sub
 
     Private Sub btnStartTheNewGame_Click(sender As Object, e As EventArgs) Handles btnStartTheNewGame.Click
@@ -166,9 +244,12 @@
     End Sub
 
     Private Sub btn5Board_Click(sender As Object, e As EventArgs) Handles btn5Board.Click
-        btn5Board.Text = "X"
+        btn5Board.Text = currentPlayer
         If CalculateWin() = True Then
             DisableButtons()
+        Else
+            SwitchPlayer()
         End If
+        btn5Board.Enabled = False
     End Sub
 End Class
