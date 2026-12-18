@@ -14,7 +14,7 @@
         btn9Board.Text = ""
     End Sub
 
-    Private Function CalculateWin() As Boolean 'This function calcualtes if the player won or not
+    Private Function CalculateWin() As Boolean 'This function calcualtes which player won and then displays the player name and the word "Won"
         If btn1Board.Text = "X" AndAlso
             btn2Board.Text = "X" AndAlso
             btn3Board.Text = "X" Then
@@ -92,8 +92,8 @@
     End Sub
 
     Private Sub btn1Board_Click(sender As Object, e As EventArgs) Handles btn1Board.Click
-        btn1Board.Text = "X"
-        If CalculateWin() = True Then
+        btn1Board.Text = "X" ' This gives player 1 the turn
+        If CalculateWin() = True Then ' this if will calculate whether the player won or not and if they won it will call the winfunction and disable the buttons
             DisableButtons()
         End If
 
