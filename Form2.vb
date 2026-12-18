@@ -147,13 +147,10 @@
     End Sub
 
     Private Sub btn1Board_Click(sender As Object, e As EventArgs) Handles btn1Board.Click
-<<<<<<< HEAD
+
         btn1Board.Text = currentPlayer
-        If CalculateWin() = True Then
-=======
-        btn1Board.Text = "X" ' This gives player 1 the turn
         If CalculateWin() = True Then ' this if will calculate whether the player won or not and if they won it will call the winfunction and disable the buttons
->>>>>>> 4a2a2718b389f89aea0b7acd0932f3799f27ce50
+
             DisableButtons()
         Else
             SwitchPlayer()
