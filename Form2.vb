@@ -1,4 +1,4 @@
-﻿Public Class Form2
+Public Class Form2
     Dim currentPlayer As String = "X"
     Dim TurnNum As Integer = 9
     Dim Turn As Integer = 0
@@ -53,82 +53,82 @@
         If btn1Board.Text = "X" AndAlso
             btn2Board.Text = "X" AndAlso
             btn3Board.Text = "X" Then
-            MessageBox.Show("player1 wins!")
+            MessageBox.Show(lblPly1Turn.Text & " wins!")
             Return True
         ElseIf btn1Board.Text = "O" AndAlso
                btn2Board.Text = "O" AndAlso
                btn3Board.Text = "O" Then
-            MessageBox.Show("Player 2 Wins!")
+            MessageBox.Show(lblPly2Turn.Text & " wins!")
             Return True
         ElseIf btn1Board.Text = "X" AndAlso
                btn5Board.Text = "X" AndAlso
                btn9Board.Text = "X" Then
-            MessageBox.Show("Player1 Wins!")
+            MessageBox.Show(lblPly1Turn.Text & " wins!")
             Return True
         ElseIf btn1Board.Text = "O" AndAlso
                 btn5Board.Text = "O" AndAlso
                 btn9Board.Text = "O" Then
-            MessageBox.Show("Player2 Wins!")
+            MessageBox.Show(lblPly2Turn.Text & " wins!")
             Return True
         ElseIf btn1Board.Text = "X" AndAlso
                 btn4Board.Text = "X" AndAlso
                 btn7Board.Text = "X" Then
-            MessageBox.Show("Player1 Wins!")
+            MessageBox.Show(lblPly1Turn.Text & " wins!")
             Return True
         ElseIf btn1Board.Text = "O" AndAlso
                 btn4Board.Text = "O" AndAlso
                 btn7Board.Text = "O" Then
-            MessageBox.Show("Player2 Wins!")
+            MessageBox.Show(lblPly2Turn.Text & " wins!")
             Return True
         ElseIf btn2Board.Text = "X" AndAlso
                 btn5Board.Text = "X" AndAlso
                 btn8Board.Text = "X" Then
-            MessageBox.Show("Player1 Wins!")
+            MessageBox.Show(lblPly1Turn.Text & " wins!")
             Return True
         ElseIf btn2Board.Text = "O" AndAlso
                 btn5Board.Text = "O" AndAlso
                 btn8Board.Text = "O" Then
-            MessageBox.Show("Player2 Wins!")
+            MessageBox.Show(lblPly2Turn.Text & " wins!")
             Return True
         ElseIf btn3Board.Text = "X" AndAlso
                 btn6Board.Text = "X" AndAlso
                 btn9Board.Text = "X" Then
-            MessageBox.Show("Player1 Wins!")
+            MessageBox.Show(lblPly1Turn.Text & " wins!")
             Return True
         ElseIf btn3Board.Text = "O" AndAlso
                 btn6Board.Text = "O" AndAlso
                 btn9Board.Text = "O" Then
-            MessageBox.Show("Player2 Wins!")
+            MessageBox.Show(lblPly2Turn.Text & " wins!")
             Return True
         ElseIf btn3Board.Text = "X" AndAlso
                 btn5Board.Text = "X" AndAlso
                 btn7Board.Text = "X" Then
-            MessageBox.Show("Player1 Wins!")
+            MessageBox.Show(lblPly1Turn.Text & " wins!")
             Return True
         ElseIf btn3Board.Text = "O" AndAlso
                 btn5Board.Text = "O" AndAlso
                 btn7Board.Text = "O" Then
-            MessageBox.Show("Player2 Wins!")
+            MessageBox.Show(lblPly2Turn.Text & " wins!")
             Return True
         ElseIf btn4Board.Text = "X" AndAlso
                 btn5Board.Text = "X" AndAlso
                 btn6Board.Text = "X" Then
-            MessageBox.Show("Player1 Wins!")
+            MessageBox.Show(lblPly1Turn.Text & " wins!")
             Return True
         ElseIf btn4Board.Text = "O" AndAlso
                 btn5Board.Text = "O" AndAlso
                 btn6Board.Text = "O" Then
-            MessageBox.Show("Player2 Wins!")
+            MessageBox.Show(lblPly2Turn.Text & " wins!")
             Return True
         ElseIf btn7Board.Text = "X" AndAlso
                 btn8Board.Text = "X" AndAlso
                 btn9Board.Text = "X" Then
-            MessageBox.Show("Player1 Wins!")
+            MessageBox.Show(lblPly1Turn.Text & " wins!")
             Return True
         ElseIf btn7Board.Text = "O" AndAlso
                 btn8Board.Text = "O" AndAlso
                 btn9Board.Text = "O" Then
-            MessageBox.Show("Player2 Wins!")
+            MessageBox.Show(lblPly2Turn.Text & " wins!")
             Return True
 
 
@@ -308,5 +308,9 @@
             SwitchPlayer()
         End If
         btn5Board.Enabled = False
+    End Sub
+
+    Private Sub lblPly1Turn_Click(sender As Object, e As EventArgs) Handles lblPly1Turn.Click
+        Show(Form1)
     End Sub
 End Class
