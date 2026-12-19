@@ -3,6 +3,27 @@
     Dim TurnNum As Integer = 9
     Dim Turn As Integer = 0
 
+    Private Sub UpdateTurnLabels()
+        lblPly1Turn.Invalidate()
+        lblPly2Turn.Invalidate()
+    End Sub
+
+    Private Sub lblPly1Turn_Paint(sender As Object, e As PaintEventArgs) Handles lblPly1Turn.Paint
+        If currentPlayer = "X" Then
+            Using borderPen As New Pen(Color.Gold, 3)
+                e.Graphics.DrawRectangle(borderPen, 1, 1, lblPly1Turn.Width - 3, lblPly1Turn.Height - 3)
+            End Using
+        End If
+    End Sub
+
+    Private Sub lblPly2Turn_Paint(sender As Object, e As PaintEventArgs) Handles lblPly2Turn.Paint
+        If currentPlayer = "O" Then
+            Using borderPen As New Pen(Color.Gold, 3)
+                e.Graphics.DrawRectangle(borderPen, 1, 1, lblPly2Turn.Width - 3, lblPly2Turn.Height - 3)
+            End Using
+        End If
+    End Sub
+
     Private Function Draw() As Boolean
         Return Turn = TurnNum
     End Function
@@ -13,6 +34,7 @@
         Else
             currentPlayer = "X"
         End If
+        UpdateTurnLabels()
     End Sub
 
     Private Sub ClearButtons() 'This functions clears out the buttons
@@ -139,7 +161,7 @@
         btn9Board.Enabled = False
     End Sub
     Private Sub Form2_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-
+        UpdateTurnLabels()
     End Sub
 
     Private Sub btn1Board_Click(sender As Object, e As EventArgs) Handles btn1Board.Click
@@ -147,7 +169,7 @@
         Turn += 1
         If CalculateWin() = True Then
             DisableButtons()
-        ElseIf Draw = True Then
+        ElseIf Draw() = True Then
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
@@ -258,6 +280,7 @@
         ClearButtons()
         Turn = 0
         currentPlayer = "X"
+        UpdateTurnLabels()
         EnabledButtons()
     End Sub
 

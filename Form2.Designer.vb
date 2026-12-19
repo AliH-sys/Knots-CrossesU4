@@ -35,6 +35,8 @@ Partial Class Form2
         btnGoingBackToTheMainMenu = New Button()
         btnPauseTheGame = New Button()
         btnResumeTheGame = New Button()
+        lblPly2Turn = New Label()
+        lblPly1Turn = New Label()
         SuspendLayout()
         ' 
         ' btn1Board
@@ -145,12 +147,34 @@ Partial Class Form2
         btnResumeTheGame.Text = "Resume The Game"
         btnResumeTheGame.UseVisualStyleBackColor = True
         ' 
+        ' lblPly2Turn
+        ' 
+        lblPly2Turn.AutoSize = True
+        lblPly2Turn.Font = New Font("Segoe UI Variable Display", 22F)
+        lblPly2Turn.Location = New Point(463, 9)
+        lblPly2Turn.Name = "lblPly2Turn"
+        lblPly2Turn.Size = New Size(211, 40)
+        lblPly2Turn.TabIndex = 6
+        lblPly2Turn.Text = "(Player2Name)"
+        ' 
+        ' lblPly1Turn
+        ' 
+        lblPly1Turn.AutoSize = True
+        lblPly1Turn.Font = New Font("Segoe UI Variable Display", 22F)
+        lblPly1Turn.Location = New Point(246, 9)
+        lblPly1Turn.Name = "lblPly1Turn"
+        lblPly1Turn.Size = New Size(206, 40)
+        lblPly1Turn.TabIndex = 6
+        lblPly1Turn.Text = "(Player1Name)"
+        ' 
         ' Form2
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(182), CByte(198), CByte(250))
         ClientSize = New Size(929, 498)
+        Controls.Add(lblPly1Turn)
+        Controls.Add(lblPly2Turn)
         Controls.Add(btnResumeTheGame)
         Controls.Add(btnPauseTheGame)
         Controls.Add(btnGoingBackToTheMainMenu)
@@ -168,6 +192,7 @@ Partial Class Form2
         Name = "Form2"
         Text = "Form2"
         ResumeLayout(False)
+        PerformLayout()
     End Sub
 
     Friend WithEvents btn1Board As Button
@@ -183,6 +208,8 @@ Partial Class Form2
     Friend WithEvents btnGoingBackToTheMainMenu As Button
     Friend WithEvents btnPauseTheGame As Button
     Friend WithEvents btnResumeTheGame As Button
+    Friend WithEvents lblPly2Turn As Label
+    Friend WithEvents lblPly1Turn As Label
 
 
 
