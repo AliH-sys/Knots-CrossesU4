@@ -3,13 +3,9 @@
     Dim TurnNum As Integer = 9
     Dim Turn As Integer = 0
 
-    Private Sub Draw()
-        While Turn < TurnNum
-            Turn += 1
-
-
-        End While
-    End Sub
+    Private Function Draw() As Boolean
+        Return Turn = TurnNum
+    End Function
 
     Private Sub SwitchPlayer()
         If currentPlayer = "X" Then
@@ -147,10 +143,12 @@
     End Sub
 
     Private Sub btn1Board_Click(sender As Object, e As EventArgs) Handles btn1Board.Click
-
         btn1Board.Text = currentPlayer
-        If CalculateWin() = True Then ' this if will calculate whether the player won or not and if they won it will call the winfunction and disable the buttons
-
+        Turn += 1
+        If CalculateWin() = True Then
+            DisableButtons()
+        ElseIf Draw = True Then
+            MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
             SwitchPlayer()
@@ -160,7 +158,11 @@
 
     Private Sub btn2Board_Click(sender As Object, e As EventArgs) Handles btn2Board.Click
         btn2Board.Text = currentPlayer
+        Turn += 1
         If CalculateWin() = True Then
+            DisableButtons()
+        ElseIf Draw() = True Then
+            MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
             SwitchPlayer()
@@ -170,7 +172,11 @@
 
     Private Sub btn3Board_Click(sender As Object, e As EventArgs) Handles btn3Board.Click
         btn3Board.Text = currentPlayer
+        Turn += 1
         If CalculateWin() = True Then
+            DisableButtons()
+        ElseIf Draw() = True Then
+            MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
             SwitchPlayer()
@@ -180,7 +186,11 @@
 
     Private Sub btn4Board_Click(sender As Object, e As EventArgs) Handles btn4Board.Click
         btn4Board.Text = currentPlayer
+        Turn += 1
         If CalculateWin() = True Then
+            DisableButtons()
+        ElseIf Draw() = True Then
+            MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
             SwitchPlayer()
@@ -190,7 +200,11 @@
 
     Private Sub btn6Board_Click(sender As Object, e As EventArgs) Handles btn6Board.Click
         btn6Board.Text = currentPlayer
+        Turn += 1
         If CalculateWin() = True Then
+            DisableButtons()
+        ElseIf Draw() = True Then
+            MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
             SwitchPlayer()
@@ -200,7 +214,11 @@
 
     Private Sub btn7Board_Click(sender As Object, e As EventArgs) Handles btn7Board.Click
         btn7Board.Text = currentPlayer
+        Turn += 1
         If CalculateWin() = True Then
+            DisableButtons()
+        ElseIf Draw() = True Then
+            MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
             SwitchPlayer()
@@ -210,7 +228,11 @@
 
     Private Sub btn8Board_Click(sender As Object, e As EventArgs) Handles btn8Board.Click
         btn8Board.Text = currentPlayer
+        Turn += 1
         If CalculateWin() = True Then
+            DisableButtons()
+        ElseIf Draw() = True Then
+            MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
             SwitchPlayer()
@@ -220,7 +242,11 @@
 
     Private Sub btn9Board_Click(sender As Object, e As EventArgs) Handles btn9Board.Click
         btn9Board.Text = currentPlayer
+        Turn += 1
         If CalculateWin() = True Then
+            DisableButtons()
+        ElseIf Draw() = True Then
+            MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
             SwitchPlayer()
@@ -230,6 +256,8 @@
 
     Private Sub btnStartTheNewGame_Click(sender As Object, e As EventArgs) Handles btnStartTheNewGame.Click
         ClearButtons()
+        Turn = 0
+        currentPlayer = "X"
         EnabledButtons()
     End Sub
 
@@ -247,7 +275,11 @@
 
     Private Sub btn5Board_Click(sender As Object, e As EventArgs) Handles btn5Board.Click
         btn5Board.Text = currentPlayer
+        Turn += 1
         If CalculateWin() = True Then
+            DisableButtons()
+        ElseIf Draw() = True Then
+            MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
             SwitchPlayer()
