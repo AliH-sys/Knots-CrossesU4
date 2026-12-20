@@ -22,7 +22,7 @@ Public Class Form1
     End Sub
 
     Public Sub RefreshScoreDisplay()
-        Label2.Text = txtPly1.Text & " - (" & ScoreStorage.GetScore(txtPly1.Text) & ")" & vbCrLf & txtPly2.Text & " - (" & ScoreStorage.GetScore(txtPly2.Text) & ")"
+        lblMainMenuScoreBoard.Text = txtPly1.Text & " - (" & ScoreStorage.GetScore(txtPly1.Text) & ")" & vbCrLf & txtPly2.Text & " - (" & ScoreStorage.GetScore(txtPly2.Text) & ")"
     End Sub
 
     Public Sub RecordWin(playerName As String)
@@ -39,7 +39,7 @@ Public Class Form1
         RefreshScoreDisplay()
     End Sub
 
-    Private Sub lblPlayer1Name_Click(sender As Object, e As EventArgs) Handles lblPlayer1Name.Click, Label2.Click
+    Private Sub lblPlayer1Name_Click(sender As Object, e As EventArgs) Handles lblPlayer1Name.Click, lblMainMenuScoreBoard.Click
 
     End Sub
 

@@ -313,4 +313,24 @@ Public Class Form2
     Private Sub lblPly1Turn_Click(sender As Object, e As EventArgs) Handles lblPly1Turn.Click
         Show(Form1)
     End Sub
+
+    Private Sub Label1_Click(sender As Object, e As EventArgs) Handles lblScoreBoardTitle.Click
+
+    End Sub
+
+    Private Sub Label2_Click(sender As Object, e As EventArgs) Handles lblWinsScoreBoardPnl.Click, Label1.Click, lblDrawsScoreBoardPnl.Click, lblPlayer1ScoreBoardPnl.Click, lblPlayer2ScoreBoardPnl.Click
+
+    End Sub
+
+    Private Sub Panel1_Paint(sender As Object, e As PaintEventArgs)
+
+    End Sub
+
+    Private Sub Panel1_Paint_1(sender As Object, e As PaintEventArgs) Handles pnlScoreBoard.Paint
+
+    End Sub
+
+    Private Sub Label2_Click_1(sender As Object, e As EventArgs) Handles lblLossesScoreBoardPnl.Click
+
+    End Sub
 End Class

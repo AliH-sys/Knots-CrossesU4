@@ -30,7 +30,7 @@ Partial Class Form1
         lblPlayer1Name = New Label()
         lblPlayer2Name = New Label()
         txtPly2 = New TextBox()
-        Label2 = New Label()
+        lblMainMenuScoreBoard = New Label()
         SuspendLayout()
         ' 
         ' Label1
@@ -51,7 +51,7 @@ Partial Class Form1
         btnStartGame.BackColor = Color.FromArgb(CByte(255), CByte(147), CByte(23))
         btnStartGame.Font = New Font("Segoe UI Variable Display", 27.75F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnStartGame.ForeColor = Color.White
-        btnStartGame.Location = New Point(114, 78)
+        btnStartGame.Location = New Point(114, 94)
         btnStartGame.Name = "btnStartGame"
         btnStartGame.Size = New Size(314, 91)
         btnStartGame.TabIndex = 1
@@ -130,18 +130,18 @@ Partial Class Form1
         txtPly2.Size = New Size(167, 74)
         txtPly2.TabIndex = 8
         ' 
-        ' Label2
+        ' lblMainMenuScoreBoard
         ' 
-        Label2.AutoSize = True
-        Label2.BackColor = Color.FromArgb(CByte(255), CByte(147), CByte(23))
-        Label2.BorderStyle = BorderStyle.FixedSingle
-        Label2.Font = New Font("Segoe UI Variable Display", 20.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label2.ForeColor = Color.White
-        Label2.Location = New Point(464, 78)
-        Label2.Name = "Label2"
-        Label2.Size = New Size(248, 74)
-        Label2.TabIndex = 7
-        Label2.Text = "(Player1) - (Score)" & vbCrLf & "(player2) - (Score)"
+        lblMainMenuScoreBoard.AutoSize = True
+        lblMainMenuScoreBoard.BackColor = Color.FromArgb(CByte(255), CByte(147), CByte(23))
+        lblMainMenuScoreBoard.BorderStyle = BorderStyle.FixedSingle
+        lblMainMenuScoreBoard.Font = New Font("Segoe UI Variable Display", 20.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblMainMenuScoreBoard.ForeColor = Color.White
+        lblMainMenuScoreBoard.Location = New Point(464, 78)
+        lblMainMenuScoreBoard.Name = "lblMainMenuScoreBoard"
+        lblMainMenuScoreBoard.Size = New Size(248, 74)
+        lblMainMenuScoreBoard.TabIndex = 7
+        lblMainMenuScoreBoard.Text = "(Player1) - (Score)" & vbCrLf & "(player2) - (Score)"
         ' 
         ' Form1
         ' 
@@ -151,7 +151,7 @@ Partial Class Form1
         ClientSize = New Size(929, 498)
         Controls.Add(lblPlayer2Name)
         Controls.Add(txtPly2)
-        Controls.Add(Label2)
+        Controls.Add(lblMainMenuScoreBoard)
         Controls.Add(lblPlayer1Name)
         Controls.Add(txtPly1)
         Controls.Add(bntExitTheGame)
@@ -173,6 +173,6 @@ Partial Class Form1
     Friend WithEvents lblPlayer1Name As Label
     Friend WithEvents lblPlayer2Name As Label
     Friend WithEvents txtPly2 As TextBox
-    Friend WithEvents Label2 As Label
+    Friend WithEvents lblMainMenuScoreBoard As Label
 
 End Class

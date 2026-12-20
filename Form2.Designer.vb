@@ -1,4 +1,4 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
 Partial Class Form2
     Inherits System.Windows.Forms.Form
 
@@ -37,13 +37,21 @@ Partial Class Form2
         btnResumeTheGame = New Button()
         lblPly2Turn = New Label()
         lblPly1Turn = New Label()
+        lblScoreBoardTitle = New Label()
+        lblWinsScoreBoardPnl = New Label()
+        lblDrawsScoreBoardPnl = New Label()
+        lblPlayer1ScoreBoardPnl = New Label()
+        lblPlayer2ScoreBoardPnl = New Label()
+        pnlScoreBoard = New Panel()
+        lblLossesScoreBoardPnl = New Label()
+        pnlScoreBoard.SuspendLayout()
         SuspendLayout()
         ' 
         ' btn1Board
         ' 
         btn1Board.Location = New Point(246, 74)
         btn1Board.Name = "btn1Board"
-        btn1Board.Size = New Size(136, 108)
+        btn1Board.Size = New Size(136, 111)
         btn1Board.TabIndex = 0
         btn1Board.UseVisualStyleBackColor = True
         ' 
@@ -161,11 +169,78 @@ Partial Class Form2
         ' 
         lblPly1Turn.AutoSize = True
         lblPly1Turn.Font = New Font("Segoe UI Variable Display", 22F)
-        lblPly1Turn.Location = New Point(246, 9)
+        lblPly1Turn.Location = New Point(251, 9)
         lblPly1Turn.Name = "lblPly1Turn"
         lblPly1Turn.Size = New Size(206, 40)
         lblPly1Turn.TabIndex = 6
         lblPly1Turn.Text = "(Player1Name)"
+        ' 
+        ' lblScoreBoardTitle
+        ' 
+        lblScoreBoardTitle.AutoSize = True
+        lblScoreBoardTitle.Font = New Font("Segoe UI Variable Display", 24F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        lblScoreBoardTitle.Location = New Point(59, 42)
+        lblScoreBoardTitle.Name = "lblScoreBoardTitle"
+        lblScoreBoardTitle.Size = New Size(102, 43)
+        lblScoreBoardTitle.TabIndex = 7
+        lblScoreBoardTitle.Text = "Score"
+        ' 
+        ' lblWinsScoreBoardPnl
+        ' 
+        lblWinsScoreBoardPnl.AutoSize = True
+        lblWinsScoreBoardPnl.Location = New Point(0, 40)
+        lblWinsScoreBoardPnl.Name = "lblWinsScoreBoardPnl"
+        lblWinsScoreBoardPnl.Size = New Size(36, 15)
+        lblWinsScoreBoardPnl.TabIndex = 8
+        lblWinsScoreBoardPnl.Text = "Wins:"
+        ' 
+        ' lblDrawsScoreBoardPnl
+        ' 
+        lblDrawsScoreBoardPnl.AutoSize = True
+        lblDrawsScoreBoardPnl.Location = New Point(0, 99)
+        lblDrawsScoreBoardPnl.Name = "lblDrawsScoreBoardPnl"
+        lblDrawsScoreBoardPnl.Size = New Size(39, 15)
+        lblDrawsScoreBoardPnl.TabIndex = 8
+        lblDrawsScoreBoardPnl.Text = "Draws"
+        ' 
+        ' lblPlayer1ScoreBoardPnl
+        ' 
+        lblPlayer1ScoreBoardPnl.AutoSize = True
+        lblPlayer1ScoreBoardPnl.Location = New Point(53, 16)
+        lblPlayer1ScoreBoardPnl.Name = "lblPlayer1ScoreBoardPnl"
+        lblPlayer1ScoreBoardPnl.Size = New Size(45, 15)
+        lblPlayer1ScoreBoardPnl.TabIndex = 8
+        lblPlayer1ScoreBoardPnl.Text = "Player1"
+        ' 
+        ' lblPlayer2ScoreBoardPnl
+        ' 
+        lblPlayer2ScoreBoardPnl.AutoSize = True
+        lblPlayer2ScoreBoardPnl.Location = New Point(117, 16)
+        lblPlayer2ScoreBoardPnl.Name = "lblPlayer2ScoreBoardPnl"
+        lblPlayer2ScoreBoardPnl.Size = New Size(45, 15)
+        lblPlayer2ScoreBoardPnl.TabIndex = 8
+        lblPlayer2ScoreBoardPnl.Text = "Player2"
+        ' 
+        ' pnlScoreBoard
+        ' 
+        pnlScoreBoard.Controls.Add(lblLossesScoreBoardPnl)
+        pnlScoreBoard.Controls.Add(lblDrawsScoreBoardPnl)
+        pnlScoreBoard.Controls.Add(lblPlayer2ScoreBoardPnl)
+        pnlScoreBoard.Controls.Add(lblPlayer1ScoreBoardPnl)
+        pnlScoreBoard.Controls.Add(lblWinsScoreBoardPnl)
+        pnlScoreBoard.Location = New Point(-1, 102)
+        pnlScoreBoard.Name = "pnlScoreBoard"
+        pnlScoreBoard.Size = New Size(224, 194)
+        pnlScoreBoard.TabIndex = 9
+        ' 
+        ' lblLossesScoreBoardPnl
+        ' 
+        lblLossesScoreBoardPnl.AutoSize = True
+        lblLossesScoreBoardPnl.Location = New Point(-2, 68)
+        lblLossesScoreBoardPnl.Name = "lblLossesScoreBoardPnl"
+        lblLossesScoreBoardPnl.Size = New Size(41, 15)
+        lblLossesScoreBoardPnl.TabIndex = 9
+        lblLossesScoreBoardPnl.Text = "Losses"
         ' 
         ' Form2
         ' 
@@ -173,6 +248,8 @@ Partial Class Form2
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(182), CByte(198), CByte(250))
         ClientSize = New Size(929, 498)
+        Controls.Add(pnlScoreBoard)
+        Controls.Add(lblScoreBoardTitle)
         Controls.Add(lblPly1Turn)
         Controls.Add(lblPly2Turn)
         Controls.Add(btnResumeTheGame)
@@ -191,6 +268,8 @@ Partial Class Form2
         Cursor = Cursors.Cross
         Name = "Form2"
         Text = "Form2"
+        pnlScoreBoard.ResumeLayout(False)
+        pnlScoreBoard.PerformLayout()
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -210,6 +289,14 @@ Partial Class Form2
     Friend WithEvents btnResumeTheGame As Button
     Friend WithEvents lblPly2Turn As Label
     Friend WithEvents lblPly1Turn As Label
+    Friend WithEvents lblScoreBoardTitle As Label
+    Friend WithEvents lblWinsScoreBoardPnl As Label
+    Friend WithEvents lblLossesScoreBoardPnl As Label
+    Friend WithEvents Label1 As Label
+    Friend WithEvents lblDrawsScoreBoardPnl As Label
+    Friend WithEvents lblPlayer1ScoreBoardPnl As Label
+    Friend WithEvents lblPlayer2ScoreBoardPnl As Label
+    Friend WithEvents pnlScoreBoard As Panel
 
 
 
