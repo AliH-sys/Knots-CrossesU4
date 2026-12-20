@@ -53,82 +53,82 @@ Public Class Form2
         If btn1Board.Text = "X" AndAlso
             btn2Board.Text = "X" AndAlso
             btn3Board.Text = "X" Then
-            MessageBox.Show(lblPly1Turn.Text & " wins!")
+            Form1.RecordWin(lblPly1Turn.Text)
             Return True
         ElseIf btn1Board.Text = "O" AndAlso
                btn2Board.Text = "O" AndAlso
                btn3Board.Text = "O" Then
-            MessageBox.Show(lblPly2Turn.Text & " wins!")
+            Form1.RecordWin(lblPly2Turn.Text)
             Return True
         ElseIf btn1Board.Text = "X" AndAlso
                btn5Board.Text = "X" AndAlso
                btn9Board.Text = "X" Then
-            MessageBox.Show(lblPly1Turn.Text & " wins!")
+            Form1.RecordWin(lblPly1Turn.Text)
             Return True
         ElseIf btn1Board.Text = "O" AndAlso
                 btn5Board.Text = "O" AndAlso
                 btn9Board.Text = "O" Then
-            MessageBox.Show(lblPly2Turn.Text & " wins!")
+            Form1.RecordWin(lblPly2Turn.Text)
             Return True
         ElseIf btn1Board.Text = "X" AndAlso
                 btn4Board.Text = "X" AndAlso
                 btn7Board.Text = "X" Then
-            MessageBox.Show(lblPly1Turn.Text & " wins!")
+            Form1.RecordWin(lblPly1Turn.Text)
             Return True
         ElseIf btn1Board.Text = "O" AndAlso
                 btn4Board.Text = "O" AndAlso
                 btn7Board.Text = "O" Then
-            MessageBox.Show(lblPly2Turn.Text & " wins!")
+            Form1.RecordWin(lblPly2Turn.Text)
             Return True
         ElseIf btn2Board.Text = "X" AndAlso
                 btn5Board.Text = "X" AndAlso
                 btn8Board.Text = "X" Then
-            MessageBox.Show(lblPly1Turn.Text & " wins!")
+            Form1.RecordWin(lblPly1Turn.Text)
             Return True
         ElseIf btn2Board.Text = "O" AndAlso
                 btn5Board.Text = "O" AndAlso
                 btn8Board.Text = "O" Then
-            MessageBox.Show(lblPly2Turn.Text & " wins!")
+            Form1.RecordWin(lblPly2Turn.Text)
             Return True
         ElseIf btn3Board.Text = "X" AndAlso
                 btn6Board.Text = "X" AndAlso
                 btn9Board.Text = "X" Then
-            MessageBox.Show(lblPly1Turn.Text & " wins!")
+            Form1.RecordWin(lblPly1Turn.Text)
             Return True
         ElseIf btn3Board.Text = "O" AndAlso
                 btn6Board.Text = "O" AndAlso
                 btn9Board.Text = "O" Then
-            MessageBox.Show(lblPly2Turn.Text & " wins!")
+            Form1.RecordWin(lblPly2Turn.Text)
             Return True
         ElseIf btn3Board.Text = "X" AndAlso
                 btn5Board.Text = "X" AndAlso
                 btn7Board.Text = "X" Then
-            MessageBox.Show(lblPly1Turn.Text & " wins!")
+            Form1.RecordWin(lblPly1Turn.Text)
             Return True
         ElseIf btn3Board.Text = "O" AndAlso
                 btn5Board.Text = "O" AndAlso
                 btn7Board.Text = "O" Then
-            MessageBox.Show(lblPly2Turn.Text & " wins!")
+            Form1.RecordWin(lblPly2Turn.Text)
             Return True
         ElseIf btn4Board.Text = "X" AndAlso
                 btn5Board.Text = "X" AndAlso
                 btn6Board.Text = "X" Then
-            MessageBox.Show(lblPly1Turn.Text & " wins!")
+            Form1.RecordWin(lblPly1Turn.Text)
             Return True
         ElseIf btn4Board.Text = "O" AndAlso
                 btn5Board.Text = "O" AndAlso
                 btn6Board.Text = "O" Then
-            MessageBox.Show(lblPly2Turn.Text & " wins!")
+            Form1.RecordWin(lblPly2Turn.Text)
             Return True
         ElseIf btn7Board.Text = "X" AndAlso
                 btn8Board.Text = "X" AndAlso
                 btn9Board.Text = "X" Then
-            MessageBox.Show(lblPly1Turn.Text & " wins!")
+            Form1.RecordWin(lblPly1Turn.Text)
             Return True
         ElseIf btn7Board.Text = "O" AndAlso
                 btn8Board.Text = "O" AndAlso
                 btn9Board.Text = "O" Then
-            MessageBox.Show(lblPly2Turn.Text & " wins!")
+            Form1.RecordWin(lblPly2Turn.Text)
             Return True
 
 
