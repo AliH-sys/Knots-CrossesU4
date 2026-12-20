@@ -24,6 +24,32 @@ Public Class Form2
         End If
     End Sub
 
+    Private Sub UpdateScoreboard()
+        lblPlayer1ScoreBoardPnl.TextAlign = ContentAlignment.TopCenter
+        lblPlayer1ScoreBoardPnl.AutoSize = False
+        lblPlayer1ScoreBoardPnl.Location = New Point(8, 16)
+        lblPlayer1ScoreBoardPnl.Size = New Size(100, 150)
+        lblPlayer1ScoreBoardPnl.Text = lblPly1Turn.Text & vbCrLf & "Wins: " & ScoreStorage.GetStat(lblPly1Turn.Text, 0) & vbCrLf & "Losses: " & ScoreStorage.GetStat(lblPly1Turn.Text, 1) & vbCrLf & "Draws: " & ScoreStorage.GetStat(lblPly1Turn.Text, 2)
+        lblPlayer2ScoreBoardPnl.TextAlign = ContentAlignment.TopCenter
+        lblPlayer2ScoreBoardPnl.AutoSize = False
+        lblPlayer2ScoreBoardPnl.Location = New Point(116, 16)
+        lblPlayer2ScoreBoardPnl.Size = New Size(104, 150)
+        lblPlayer2ScoreBoardPnl.Text = lblPly2Turn.Text & vbCrLf & "Wins: " & ScoreStorage.GetStat(lblPly2Turn.Text, 0) & vbCrLf & "Losses: " & ScoreStorage.GetStat(lblPly2Turn.Text, 1) & vbCrLf & "Draws: " & ScoreStorage.GetStat(lblPly2Turn.Text, 2)
+        lblWinsScoreBoardPnl.Visible = False
+        lblLossesScoreBoardPnl.Visible = False
+        lblDrawsScoreBoardPnl.Visible = False
+        FitScoreLabel(lblPlayer1ScoreBoardPnl)
+        FitScoreLabel(lblPlayer2ScoreBoardPnl)
+    End Sub
+
+    Private Sub FitScoreLabel(label As Label)
+        Dim size As Single = label.Font.Size
+        While size > 6.0F AndAlso TextRenderer.MeasureText(label.Text, New Font(label.Font.FontFamily, size, label.Font.Style)).Width > label.Width - 4
+            size -= 0.5F
+        End While
+        label.Font = New Font(label.Font.FontFamily, size, label.Font.Style)
+    End Sub
+
     Private Function Draw() As Boolean
         Return Turn = TurnNum
     End Function
@@ -161,7 +187,13 @@ Public Class Form2
         btn9Board.Enabled = False
     End Sub
     Private Sub Form2_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        lblScoreBoardTitle.AutoSize = False
+        lblScoreBoardTitle.Location = New Point(pnlScoreBoard.Left, 42)
+        lblScoreBoardTitle.Size = New Size(pnlScoreBoard.Width, 43)
+        lblScoreBoardTitle.TextAlign = ContentAlignment.MiddleCenter
+        ResponsiveLayout.Attach(Me)
         UpdateTurnLabels()
+        UpdateScoreboard()
     End Sub
 
     Private Sub btn1Board_Click(sender As Object, e As EventArgs) Handles btn1Board.Click
@@ -170,6 +202,9 @@ Public Class Form2
         If CalculateWin() = True Then
             DisableButtons()
         ElseIf Draw() = True Then
+            ScoreStorage.AddDraw(lblPly1Turn.Text)
+            ScoreStorage.AddDraw(lblPly2Turn.Text)
+            UpdateScoreboard()
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
@@ -184,6 +219,9 @@ Public Class Form2
         If CalculateWin() = True Then
             DisableButtons()
         ElseIf Draw() = True Then
+            ScoreStorage.AddDraw(lblPly1Turn.Text)
+            ScoreStorage.AddDraw(lblPly2Turn.Text)
+            UpdateScoreboard()
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
@@ -198,6 +236,9 @@ Public Class Form2
         If CalculateWin() = True Then
             DisableButtons()
         ElseIf Draw() = True Then
+            ScoreStorage.AddDraw(lblPly1Turn.Text)
+            ScoreStorage.AddDraw(lblPly2Turn.Text)
+            UpdateScoreboard()
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
@@ -212,6 +253,9 @@ Public Class Form2
         If CalculateWin() = True Then
             DisableButtons()
         ElseIf Draw() = True Then
+            ScoreStorage.AddDraw(lblPly1Turn.Text)
+            ScoreStorage.AddDraw(lblPly2Turn.Text)
+            UpdateScoreboard()
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
@@ -226,6 +270,9 @@ Public Class Form2
         If CalculateWin() = True Then
             DisableButtons()
         ElseIf Draw() = True Then
+            ScoreStorage.AddDraw(lblPly1Turn.Text)
+            ScoreStorage.AddDraw(lblPly2Turn.Text)
+            UpdateScoreboard()
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
@@ -240,6 +287,9 @@ Public Class Form2
         If CalculateWin() = True Then
             DisableButtons()
         ElseIf Draw() = True Then
+            ScoreStorage.AddDraw(lblPly1Turn.Text)
+            ScoreStorage.AddDraw(lblPly2Turn.Text)
+            UpdateScoreboard()
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
@@ -254,6 +304,9 @@ Public Class Form2
         If CalculateWin() = True Then
             DisableButtons()
         ElseIf Draw() = True Then
+            ScoreStorage.AddDraw(lblPly1Turn.Text)
+            ScoreStorage.AddDraw(lblPly2Turn.Text)
+            UpdateScoreboard()
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
@@ -268,6 +321,9 @@ Public Class Form2
         If CalculateWin() = True Then
             DisableButtons()
         ElseIf Draw() = True Then
+            ScoreStorage.AddDraw(lblPly1Turn.Text)
+            ScoreStorage.AddDraw(lblPly2Turn.Text)
+            UpdateScoreboard()
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else
@@ -281,6 +337,7 @@ Public Class Form2
         Turn = 0
         currentPlayer = "X"
         UpdateTurnLabels()
+        UpdateScoreboard()
         EnabledButtons()
     End Sub
 
@@ -302,6 +359,9 @@ Public Class Form2
         If CalculateWin() = True Then
             DisableButtons()
         ElseIf Draw() = True Then
+            ScoreStorage.AddDraw(lblPly1Turn.Text)
+            ScoreStorage.AddDraw(lblPly2Turn.Text)
+            UpdateScoreboard()
             MessageBox.Show("It was a draw!")
             DisableButtons()
         Else

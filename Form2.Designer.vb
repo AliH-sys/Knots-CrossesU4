@@ -179,7 +179,7 @@ Partial Class Form2
         ' 
         lblScoreBoardTitle.AutoSize = True
         lblScoreBoardTitle.Font = New Font("Segoe UI Variable Display", 24F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        lblScoreBoardTitle.Location = New Point(59, 42)
+        lblScoreBoardTitle.Location = New Point(25, 42)
         lblScoreBoardTitle.Name = "lblScoreBoardTitle"
         lblScoreBoardTitle.Size = New Size(102, 43)
         lblScoreBoardTitle.TabIndex = 7
@@ -206,7 +206,7 @@ Partial Class Form2
         ' lblPlayer1ScoreBoardPnl
         ' 
         lblPlayer1ScoreBoardPnl.AutoSize = True
-        lblPlayer1ScoreBoardPnl.Location = New Point(53, 16)
+        lblPlayer1ScoreBoardPnl.Location = New Point(61, 15)
         lblPlayer1ScoreBoardPnl.Name = "lblPlayer1ScoreBoardPnl"
         lblPlayer1ScoreBoardPnl.Size = New Size(45, 15)
         lblPlayer1ScoreBoardPnl.TabIndex = 8
@@ -215,7 +215,7 @@ Partial Class Form2
         ' lblPlayer2ScoreBoardPnl
         ' 
         lblPlayer2ScoreBoardPnl.AutoSize = True
-        lblPlayer2ScoreBoardPnl.Location = New Point(117, 16)
+        lblPlayer2ScoreBoardPnl.Location = New Point(133, 16)
         lblPlayer2ScoreBoardPnl.Name = "lblPlayer2ScoreBoardPnl"
         lblPlayer2ScoreBoardPnl.Size = New Size(45, 15)
         lblPlayer2ScoreBoardPnl.TabIndex = 8
@@ -228,9 +228,9 @@ Partial Class Form2
         pnlScoreBoard.Controls.Add(lblPlayer2ScoreBoardPnl)
         pnlScoreBoard.Controls.Add(lblPlayer1ScoreBoardPnl)
         pnlScoreBoard.Controls.Add(lblWinsScoreBoardPnl)
-        pnlScoreBoard.Location = New Point(-1, 102)
+        pnlScoreBoard.Location = New Point(-2, 102)
         pnlScoreBoard.Name = "pnlScoreBoard"
-        pnlScoreBoard.Size = New Size(224, 194)
+        pnlScoreBoard.Size = New Size(242, 194)
         pnlScoreBoard.TabIndex = 9
         ' 
         ' lblLossesScoreBoardPnl

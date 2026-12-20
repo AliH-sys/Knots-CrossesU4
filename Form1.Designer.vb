@@ -63,7 +63,7 @@ Partial Class Form1
         btnResetGame.BackColor = Color.FromArgb(CByte(255), CByte(147), CByte(23))
         btnResetGame.Font = New Font("Segoe UI Variable Display Semib", 27.75F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnResetGame.ForeColor = Color.White
-        btnResetGame.Location = New Point(114, 191)
+        btnResetGame.Location = New Point(115, 198)
         btnResetGame.Name = "btnResetGame"
         btnResetGame.Size = New Size(314, 91)
         btnResetGame.TabIndex = 3
@@ -88,7 +88,7 @@ Partial Class Form1
         txtPly1.BorderStyle = BorderStyle.FixedSingle
         txtPly1.Font = New Font("Segoe UI Variable Display Semib", 37.75F, FontStyle.Bold)
         txtPly1.ForeColor = Color.White
-        txtPly1.Location = New Point(687, 191)
+        txtPly1.Location = New Point(687, 212)
         txtPly1.Name = "txtPly1"
         txtPly1.Size = New Size(167, 74)
         txtPly1.TabIndex = 6
@@ -100,7 +100,7 @@ Partial Class Form1
         lblPlayer1Name.BorderStyle = BorderStyle.FixedSingle
         lblPlayer1Name.Font = New Font("Segoe UI Variable Display", 20.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         lblPlayer1Name.ForeColor = Color.White
-        lblPlayer1Name.Location = New Point(464, 191)
+        lblPlayer1Name.Location = New Point(464, 212)
         lblPlayer1Name.Name = "lblPlayer1Name"
         lblPlayer1Name.Size = New Size(217, 74)
         lblPlayer1Name.TabIndex = 7
@@ -113,7 +113,7 @@ Partial Class Form1
         lblPlayer2Name.BorderStyle = BorderStyle.FixedSingle
         lblPlayer2Name.Font = New Font("Segoe UI Variable Display", 20.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         lblPlayer2Name.ForeColor = Color.White
-        lblPlayer2Name.Location = New Point(464, 305)
+        lblPlayer2Name.Location = New Point(464, 326)
         lblPlayer2Name.Name = "lblPlayer2Name"
         lblPlayer2Name.Size = New Size(217, 74)
         lblPlayer2Name.TabIndex = 9
@@ -125,7 +125,7 @@ Partial Class Form1
         txtPly2.BorderStyle = BorderStyle.FixedSingle
         txtPly2.Font = New Font("Segoe UI Variable Display Semib", 37.75F, FontStyle.Bold)
         txtPly2.ForeColor = Color.White
-        txtPly2.Location = New Point(687, 305)
+        txtPly2.Location = New Point(687, 326)
         txtPly2.Name = "txtPly2"
         txtPly2.Size = New Size(167, 74)
         txtPly2.TabIndex = 8
@@ -137,7 +137,7 @@ Partial Class Form1
         lblMainMenuScoreBoard.BorderStyle = BorderStyle.FixedSingle
         lblMainMenuScoreBoard.Font = New Font("Segoe UI Variable Display", 20.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         lblMainMenuScoreBoard.ForeColor = Color.White
-        lblMainMenuScoreBoard.Location = New Point(464, 78)
+        lblMainMenuScoreBoard.Location = New Point(464, 101)
         lblMainMenuScoreBoard.Name = "lblMainMenuScoreBoard"
         lblMainMenuScoreBoard.Size = New Size(248, 74)
         lblMainMenuScoreBoard.TabIndex = 7
